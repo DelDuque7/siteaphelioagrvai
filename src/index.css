@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-heading: 'Space Grotesk', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    /* Aphelio Lab Dark Premium Palette */
+    --background: 226 44% 8%;
+    --foreground: 0 0% 92%;
+
+    --card: 226 44% 10%;
+    --card-foreground: 0 0% 92%;
+
+    --popover: 226 44% 10%;
+    --popover-foreground: 0 0% 92%;
+
+    --primary: 16 100% 56%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 270 41% 11%;
+    --secondary-foreground: 0 0% 92%;
+
+    --muted: 226 30% 14%;
+    --muted-foreground: 229 9% 66%;
+
+    --accent: 259 42% 50%;
+    --accent-foreground: 0 0% 92%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 226 30% 18%;
+    --input: 226 30% 18%;
+    --ring: 16 100% 56%;
+
+    --radius: 0.625rem;
+
+    /* Custom tokens */
+    --gradient-bg: linear-gradient(135deg, hsl(270 41% 11%) 0%, hsl(226 44% 8%) 50%, hsl(226 44% 8%) 100%);
+    --glow-accent: 0 0 60px hsl(16 100% 56% / 0.15);
+    --decorative-purple: 259 42% 50%;
+
+    --sidebar-background: 226 44% 6%;
+    --sidebar-foreground: 0 0% 92%;
+    --sidebar-primary: 16 100% 56%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 226 30% 14%;
+    --sidebar-accent-foreground: 0 0% 92%;
+    --sidebar-border: 226 30% 18%;
+    --sidebar-ring: 16 100% 56%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(0 0% 92%), hsl(229 9% 76%));
+  }
+
+  .bg-gradient-main {
+    background: var(--gradient-bg);
+  }
+
+  .bg-decorative-circle {
+    background: radial-gradient(circle, hsl(var(--decorative-purple) / 0.08) 0%, transparent 70%);
+  }
+
+  .glow-orange {
+    box-shadow: var(--glow-accent);
+  }
+
+  .divider-accent {
+    @apply text-primary font-bold mx-1;
+  }
+}
