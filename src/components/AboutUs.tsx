@@ -1,5 +1,3 @@
-import viniciusPhoto from "@/assets/vinicius-duque.png";
-
 const AboutUs = () => {
   return (
     <section id="sobre" className="py-24 relative overflow-hidden">
@@ -16,21 +14,8 @@ const AboutUs = () => {
           </h2>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-12 lg:gap-20 items-center max-w-5xl mx-auto">
-          {/* Photo */}
-          <div className="flex justify-center md:justify-end">
-            <div className="relative w-72 md:w-80 lg:w-96">
-<img
-                src={viniciusPhoto}
-                alt="Vinícius Duque — Fundador da Aphelio Lab"
-                className="relative rounded-2xl w-full object-cover shadow-2xl"
-                loading="lazy"
-              />
-            </div>
-          </div>
-
-          {/* Text */}
-          <div className="space-y-5">
+        <div className="max-w-3xl mx-auto">
+          <div className="space-y-5 text-center">
             <div>
               <h3 className="font-heading text-2xl font-bold text-foreground">
                 Vinícius Duque
@@ -41,7 +26,8 @@ const AboutUs = () => {
             </div>
 
             <p className="text-muted-foreground leading-relaxed">
-              Vinícius Duque fundou a Aphelio Lab com uma visão clara: marketing não deve ser apenas estética, mas <strong className="text-foreground">estrutura</strong>.
+              Vinícius Duque fundou a Aphelio Lab com uma visão clara: marketing não deve ser apenas estética, mas{" "}
+              <strong className="text-foreground">estrutura</strong>.
             </p>
 
             <p className="text-muted-foreground leading-relaxed">
@@ -49,12 +35,13 @@ const AboutUs = () => {
             </p>
 
             <p className="text-muted-foreground leading-relaxed">
-              Mais do que criar presença digital, seu trabalho é construir <strong className="text-foreground">sistemas que funcionam mesmo quando o dono não está online</strong> — unindo estratégia, tecnologia e visão de crescimento.
+              Mais do que criar presença digital, seu trabalho é construir{" "}
+              <strong className="text-foreground">sistemas que funcionam mesmo quando o dono não está online</strong> — unindo estratégia, tecnologia e visão de crescimento.
             </p>
 
             <div className="pt-2 border-t border-border">
               <p className="text-sm text-muted-foreground italic">
-                "A Aphelio Lab nasce dessa mentalidade: menos improviso, mais estrutura."
+                &quot;A Aphelio Lab nasce dessa mentalidade: menos improviso, mais estrutura.&quot;
               </p>
             </div>
           </div>

@@ -1,4 +1,4 @@
-import { MessageSquare, Bot, RotateCcw, PenTool, Palette, ClipboardList } from "lucide-react";
+import { MessageSquare, Bot, RotateCcw, PenTool, Palette, ClipboardList, TrendingUp, Globe, Settings2 } from "lucide-react";
 
 const services = [
   {
@@ -17,9 +17,24 @@ const services = [
     description: "Follow-up automático para leads que não responderam. Recupere oportunidades que estavam perdidas.",
   },
   {
+    icon: Settings2,
+    title: "Automação de processos",
+    description: "Rotinas internas e comerciais automatizadas para reduzir retrabalho e padronizar etapas.",
+  },
+  {
+    icon: TrendingUp,
+    title: "Tráfego pago",
+    description: "Campanhas com foco em demanda e conversão — conectadas ao funil e ao atendimento.",
+  },
+  {
+    icon: Globe,
+    title: "Criação de sites",
+    description: "Landing pages e páginas institucionais rápidas, claras e pensadas para conversão.",
+  },
+  {
     icon: PenTool,
     title: "Social media estratégico",
-    description: "Conteúdo educativo, provas sociais e posts de conversão planejados para gerar autoridade e vendas.",
+    description: "Conteúdo educativo, provas e posts de conversão planejados para gerar autoridade e vendas.",
   },
   {
     icon: Palette,

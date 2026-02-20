@@ -31,7 +31,7 @@ const Header = () => {
           <img
             src="/logo-white.png"
             alt="Aphelio Lab"
-            className="h-7 md:h-8 w-auto"
+            className="h-5 md:h-6 w-auto"
             loading="eager"
           />
         </a>
