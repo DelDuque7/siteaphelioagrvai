@@ -10,13 +10,13 @@
     --font-body: 'Inter', sans-serif;
 
     /* Aphelio Lab Dark Premium Palette */
-    --background: 226 44% 8%;
+    --background: 226 44% 6%;
     --foreground: 0 0% 92%;
 
-    --card: 226 44% 10%;
+    --card: 226 44% 8%;
     --card-foreground: 0 0% 92%;
 
-    --popover: 226 44% 10%;
+    --popover: 226 44% 8%;
     --popover-foreground: 0 0% 92%;
 
     --primary: 16 100% 56%;
@@ -25,7 +25,7 @@
     --secondary: 270 41% 11%;
     --secondary-foreground: 0 0% 92%;
 
-    --muted: 226 30% 14%;
+    --muted: 226 30% 12%;
     --muted-foreground: 229 9% 66%;
 
     --accent: 259 42% 50%;
@@ -45,7 +45,7 @@
     --glow-accent: 0 0 60px hsl(16 100% 56% / 0.15);
     --decorative-purple: 259 42% 50%;
 
-    --sidebar-background: 226 44% 6%;
+    --sidebar-background: 226 44% 4%;
     --sidebar-foreground: 0 0% 92%;
     --sidebar-primary: 16 100% 56%;
     --sidebar-primary-foreground: 0 0% 100%;

@@ -27,8 +27,13 @@ const Header = () => {
       }`}
     >
       <div className="container mx-auto flex items-center justify-between py-4 px-4 lg:px-8">
-        <a href="/" className="font-heading text-2xl font-bold text-foreground tracking-tight">
-          Aphelio <span className="text-primary">Lab</span>
+        <a href="/" className="flex items-center gap-3" aria-label="Aphelio Lab">
+          <img
+            src="/logo-white.png"
+            alt="Aphelio Lab"
+            className="h-7 md:h-8 w-auto"
+            loading="eager"
+          />
         </a>
 
         <nav className="hidden md:flex items-center gap-8" aria-label="Menu principal">

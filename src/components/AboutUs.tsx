@@ -20,8 +20,7 @@ const AboutUs = () => {
           {/* Photo */}
           <div className="flex justify-center md:justify-end">
             <div className="relative w-72 md:w-80 lg:w-96">
-              <div className="absolute -inset-1 bg-primary/20 rounded-2xl blur-xl opacity-40" />
-              <img
+<img
                 src={viniciusPhoto}
                 alt="Vinícius Duque — Fundador da Aphelio Lab"
                 className="relative rounded-2xl w-full object-cover shadow-2xl"

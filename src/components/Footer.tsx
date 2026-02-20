@@ -19,11 +19,13 @@ const Footer = () => {
             <ul className="space-y-3 text-sm text-muted-foreground">
               <li className="flex items-center gap-2">
                 <Mail size={16} className="text-primary" />
-                <span>contato@apheli0lab.com.br</span>
+                <a href="mailto:apheliolab@gmail.com" className="hover:text-foreground transition-colors">apheliolab@gmail.com</a>
               </li>
               <li className="flex items-center gap-2">
-                <Instagram size={16} className="text-primary" />
-                <span>@apheli0lab</span>
+                <a href="https://www.instagram.com/apheli0lab" target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 hover:text-foreground transition-colors">
+                  <Instagram size={16} className="text-primary" />
+                  <span>@apheli0lab</span>
+                </a>
               </li>
               <li className="flex items-center gap-2">
                 <MapPin size={16} className="text-primary" />
